@@ -1,0 +1,13 @@
+name: BetaSprint
+main: com.patschgo.betasprint.BetaSprintPlugin
+version: 1.0.0
+author: patschgo
+description: Sprint boost can be triggered by held item or key mode (double-sneak).
+commands:
+  sprint:
+    description: Enable or disable your sprint trigger.
+    usage: /sprint <on|off>
+permissions:
+  betasprint.use:
+    description: Allows the player to use sprint when permission mode is enabled.
+    default: true
