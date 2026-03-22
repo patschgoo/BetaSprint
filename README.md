@@ -127,8 +127,3 @@ messages:
 - **Java:** Compiled with `--release 8`
 - **Build dependency:** `libs/craftbukkit-1060 bukkit.jar`
 
----
-
-## Author
-
-**patschgo**
